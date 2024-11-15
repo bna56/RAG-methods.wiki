@@ -35,6 +35,8 @@ Would you like to explore implementing or understanding RAG in Python?`# # ```# 
 ![image](https://github.com/user-attachments/assets/60312342-8cf6-40e8-abd8-0c1dfedaaa51)
 
 
+![image](https://github.com/user-attachments/assets/504c72e3-38ac-435b-8f29-c7ab748efa29)
+
 Overview of a RAG application
 
 A **RAG (Retrieval-Augmented Generation)** application typically integrates two key components: a **retrieval system** and a **generative model**. Here's an overview of how a RAG application might work in practice:
