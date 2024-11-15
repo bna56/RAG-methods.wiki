@@ -31,6 +31,10 @@ RAG stands for **Retrieval-Augmented Generation**. It is a framework used in art
 
 Would you like to explore implementing or understanding RAG in Python?`# # ```# ## # ````
 
+
+![image](https://github.com/user-attachments/assets/60312342-8cf6-40e8-abd8-0c1dfedaaa51)
+
+
 Overview of a RAG application
 
 A **RAG (Retrieval-Augmented Generation)** application typically integrates two key components: a **retrieval system** and a **generative model**. Here's an overview of how a RAG application might work in practice:
